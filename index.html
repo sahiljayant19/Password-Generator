@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/effect.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+    <link rel="shortcut icon" href="https://img.icons8.com/?size=50&id=8OdwzXFjBVH2&format=png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="heading">
+            <h1>Random Password Generator</h1>
+            <p>Generate Strong and Secure Passwords Easily</p>
+        </div>
+        <div id="passwordBox" class="generateBox">
+            <p id="storePassword" class="password generated-pass"></p>
+            <span id="passStatus" class="pass-status">Very Strong</span>
+        </div>
+        <span id="ps2" class="pass-status">Very Strong</span>
+        <button id="copyButton" class="copyBtn">Copy</button>
+        <div class="range-container">
+            <input type="range" id="rangeSlider" min="1" max="50" value="15" class="slider">
+            <span class="length-text">Password Length: &nbsp;</span>
+            <span id="sliderValue" class="counter">15</span>
+        </div>
+
+        <div class="checkBoxes">
+            <span>Characters used: </span>
+
+            <div class="checkBox checkBox1">
+                <input id="upperCase" type="checkbox" class="checkBX cbx1">
+                <label for="upperCase" class="label">ABC</label>
+            </div>
+
+            <div class="checkBox checkBox2">
+                <input id="lowerCase" type="checkbox" class="checkBX cbx2">
+                <label for="lowerCase" class="label">abc</label>
+            </div>
+
+            <div class="checkBox checkBox3">
+                <input id="numeric" type="checkbox" class="checkBX cbx3">
+                <label for="numeric" class="label">123</label>
+            </div>
+
+            <div class="checkBox checkBox4">
+                <input id="specialChar" type="checkbox" class="checkBX cbx4" value="4">
+                <label for="specialChar" class="label">&#$</label>
+            </div> 
+        </div>
+
+        <br><br>
+
+        <button type="button" id="rangeBtn" onclick="takePasswordRange()">Generate Password</button>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://img.icons8.com/?size=50&id=8OdwzXFjBVH2&format=png">
+                    <h3>Password Generator</h3>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Generate Password</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 PasswordGen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JavaScript/script.js"></script>
+</body>
+
+</html>
